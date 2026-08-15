@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Site Layout</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: #0f0f0f;
+            color: #fff;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        /* Top Bar */
+        .top-bar {
+            background: linear-gradient(90deg, #1a1a2e, #16213e);
+            padding: 12px 20px;
+            text-align: center;
+            font-size: 14px;
+            border-bottom: 1px solid #333;
+        }
+
+        /* Main 3 Column Layout */
+        .container {
+            display: flex;
+            flex: 1;
+            min-height: calc(100vh - 50px);
+        }
+
+        /* LEFT SIDE */
+        .left-panel {
+            width: 220px;
+            background: #1a1a2e;
+            border-right: 1px solid #333;
+            padding: 25px 15px;
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        .left-panel h3 {
+            font-size: 16px;
+            color: #00d4ff;
+            margin-bottom: 10px;
+            border-bottom: 1px solid #333;
+            padding-bottom: 8px;
+        }
+
+        .left-panel a {
+            color: #ccc;
+            text-decoration: none;
+            padding: 10px 12px;
+            border-radius: 8px;
+            transition: 0.3s;
+            font-size: 14px;
+        }
+
+        .left-panel a:hover {
+            background: #00d4ff22;
+            color: #00d4ff;
+        }
+
+        .left-box {
+            background: #16213e;
+            padding: 15px;
+            border-radius: 10px;
+            font-size: 13px;
+            line-height: 1.5;
+            color: #aaa;
+        }
+
+        /* CENTER - YOUR SITE */
+        .center-panel {
+            flex: 1;
+            background: #111;
+            display: flex;
+            flex-direction: column;
+            position: relative;
+        }
+
+        .center-header {
+            background: #1a1a2e;
+            padding: 10px;
+            text-align: center;
+            font-size: 13px;
+            color: #00d4ff;
+            border-bottom: 1px solid #333;
+        }
+
+        .iframe-container {
+            flex: 1;
+            width: 100%;
+            height: 100%;
+        }
+
+        .iframe-container iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+
+        /* Placeholder when no site is added */
+        .placeholder {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            color: #555;
+            gap: 15px;
+            padding: 40px;
+            text-align: center;
+        }
+
+        .placeholder h2 {
+            color: #00d4ff;
+            font-size: 22px;
+        }
+
+        .placeholder p {
+            font-size: 15px;
+            max-width: 400px;
+            line-height: 1.6;
+        }
+
+        .placeholder code {
+            background: #222;
+            padding: 4px 10px;
+            border-radius: 5px;
+            color: #00d4ff;
+            font-size: 13px;
+        }
+
+        /* RIGHT SIDE */
+        .right-panel {
+            width: 240px;
+            background: #1a1a2e;
+            border-left: 1px solid #333;
+            padding: 25px 15px;
+            display: flex;
+            flex-direction: column;
+            gap: 18px;
+        }
+
+        .right-panel h3 {
+            font-size: 16px;
+            color: #00d4ff;
+            margin-bottom: 8px;
+            border-bottom: 1px solid #333;
+            padding-bottom: 8px;
+        }
+
+        .card {
+            background: #16213e;
+            padding: 15px;
+            border-radius: 10px;
+            font-size: 13px;
+            line-height: 1.5;
+        }
+
+        .card h4 {
+            color: #fff;
+            margin-bottom: 8px;
+            font-size: 14px;
+        }
+
+        .card p {
+            color: #aaa;
+        }
+
+        .btn {
+            display: inline-block;
+            background: #00d4ff;
+            color: #000;
+            padding: 8px 16px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 13px;
+            text-align: center;
+            margin-top: 8px;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: #00b8e0;
+        }
+
+        /* Responsive */
+        @media (max-width: 900px) {
+            .container {
+                flex-direction: column;
+            }
+            .left-panel, .right-panel {
+                width: 100%;
+                border: none;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Top Bar -->
+    <div class="top-bar">
+        Left + Center (Your Site) + Right Layout
+    </div>
+
+    <div class="container">
+
+        <!-- LEFT PANEL -->
+        <div class="left-panel">
+            <h3>Menu</h3>
+            <a href="#">Home</a>
+            <a href="#">About</a>
+            <a href="#">Services</a>
+            <a href="#">Contact</a>
+            <a href="#">Blog</a>
+
+            <div class="left-box">
+                <strong style="color:#00d4ff;">Note:</strong><br>
+                Yeh left side hai. Tum isko edit kar sakte ho ya hata bhi sakte ho.
+            </div>
+        </div>
+
+        <!-- CENTER PANEL (Yahan apni site lagani hai) -->
+        <div class="center-panel">
+            <div class="center-header">
+                ★ Beech mein tumhari site ★
+            </div>
+
+            <!-- 
+                ==============================
+                YAHAN APNI SITE LAGA DO
+                ==============================
+                
+                Neeche wale placeholder ko hata ke yeh code laga dena:
+
+                <div class="iframe-container">
+                    <iframe src="https://tumhari-site.com" allowfullscreen></iframe>
+                </div>
+            -->
+
+            <div class="placeholder">
+                <h2>Yahan Apni Site Lagao</h2>
+                <p>
+                    Is jagah pe apni website ka link iframe mein laga dena.<br><br>
+                    Example code:
+                </p>
+                <code>
+                    &lt;iframe src="https://your-website.com"&gt;&lt;/iframe&gt;
+                </code>
+                <p style="margin-top: 20px; color: #777;">
+                    Left aur Right side already ready hain.<br>
+                    Sirf beech ka part change karna hai.
+                </p>
+            </div>
+        </div>
+
+        <!-- RIGHT PANEL -->
+        <div class="right-panel">
+            <h3>Info</h3>
+
+            <div class="card">
+                <h4>Welcome</h4>
+                <p>Yeh right side ka panel hai. Isme jo marzi content rakh sakte ho.</p>
+            </div>
+
+            <div class="card">
+                <h4>Quick Links</h4>
+                <p>• Support<br>• Privacy<br>• Terms</p>
+            </div>
+
+            <div class="card">
+                <h4>Contact</h4>
+                <p>Email: hello@example.com</p>
+                <a href="#" class="btn">Message</a>
+            </div>
+        </div>
+
+    </div>
+
+</body>
+</html>
